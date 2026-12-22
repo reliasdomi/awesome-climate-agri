@@ -1,6 +1,15 @@
-# Awesome Climate & Agriculture [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<div align="center">
 
-> A curated list of open-source tools, APIs, datasets, and resources at the intersection of climate science, agriculture, and irrigation engineering.
+# 🌍 Awesome Climate & Agriculture [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+**Open data, tools and courses for people who build software for the field: climate, soil, water, crops and satellites.**
+
+With a section for Mexico 🇲🇽 · [Suggest a resource](CONTRIBUTING.md)
+
+</div>
+
+> [!TIP]
+> **New here?** Get weather from NASA POWER, soil from SoilGrids and imagery from Copernicus Data Space, then open everything in QGIS. All four are free.
 
 Contributions welcome! Read the [contributing guidelines](CONTRIBUTING.md) first.
 
@@ -43,6 +52,7 @@ Contributions welcome! Read the [contributing guidelines](CONTRIBUTING.md) first
 - [MODIS Data (NASA)](https://modis.gsfc.nasa.gov/data/) — Moderate Resolution Imaging Spectroradiometer data portal.
 - [Landsat (USGS)](https://www.usgs.gov/landsat-missions) — Landsat satellite imagery. Data available via [EarthExplorer](https://earthexplorer.usgs.gov/).
 - [QGIS](https://qgis.org/) — Free, open-source cross-platform geographic information system.
+- [OpenDroneMap](https://github.com/OpenDroneMap/ODM) — Turns drone photos into orthomosaics, elevation models and point clouds.
 - [Rasterio](https://github.com/rasterio/rasterio) — Python library for reading and writing geospatial raster datasets.
 - [GeoPandas](https://geopandas.org/) — Python library extending pandas for spatial operations on geometric types.
 
@@ -51,7 +61,9 @@ Contributions welcome! Read the [contributing guidelines](CONTRIBUTING.md) first
 - [OpenET](https://etdata.org/) — Satellite-based evapotranspiration data platform using an ensemble of six ET models.
 - [PyETo](https://github.com/woodcrafty/PyETo) — Python package for calculating reference/potential evapotranspiration (FAO-56, Hargreaves, Thornthwaite).
 - [RefET](https://github.com/WSWUP/RefET) — ASCE Standardized Reference Evapotranspiration Functions in Python.
-- [FAO ETo Calculator](https://www.fao.org/land-water/databases-and-software/eto-calculator/en/) — Free software for computing reference ET with the FAO Penman-Monteith equation.
+- [FAO-56](https://www.fao.org/4/x0490e/x0490e00.htm) — Full text of the reference guide for computing crop water requirements.
+- [pyfao56](https://github.com/kthorp/pyfao56) — Python implementation of the FAO-56 dual crop coefficient method.
+- [riego-calc](https://github.com/reliasdomi/riego-calc) — Browser calculator of ET₀ and irrigation schedules for 20 Mexican crops (Spanish).
 - [FAO AQUASTAT](https://www.fao.org/aquastat/en/) — Global information system on water resources, water use, and agricultural water management.
 - [AquaCrop (FAO)](https://www.fao.org/aquacrop/en/) — Crop water productivity model simulating yield response to water.
 
@@ -97,6 +109,7 @@ Contributions welcome! Read the [contributing guidelines](CONTRIBUTING.md) first
 - [Google Earth Engine Tutorials](https://developers.google.com/earth-engine/tutorials/tutorials) — Official tutorials, guides, and trainings for GEE.
 - [Awesome GEE](https://github.com/opengeos/Awesome-GEE) — Curated list of GEE resources, tutorials, and tools.
 - [Spatial Thoughts: End-to-End GEE](https://courses.spatialthoughts.com/end-to-end-gee.html) — Comprehensive free course on Google Earth Engine.
+- [Drones + IA para agricultura de precisión](https://github.com/reliasdomi/drones-ia-agro-es) — Hands-on course in Spanish with executed notebooks and public data.
 - [Coursera: Agriculture, Economics and Nature](https://www.coursera.org/learn/agriculture-economics-nature) — Agricultural and environmental economics (University of Western Australia).
 - [Coursera: Climate Change Mitigation](https://www.coursera.org/learn/climate-change-mitigation-and-adaptation) — Energy, transport, agriculture and land use in climate mitigation.
 
